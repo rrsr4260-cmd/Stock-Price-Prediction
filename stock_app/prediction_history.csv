@@ -1,0 +1,2 @@
+Timestamp,Stock,Today_Open,Today_High,Today_Low,Today_Close,Today_Volume,Predicted_Next_Close,Expected_Change_Percent,Recommendation,Confidence_Score,Best_Model
+2026-04-06 10:34:35.771202,AAPL,272.82470703125,273.82470703125,271.82470703125,272.82470703125,22139600.0,272.375285532226,-0.16472903202734815,HOLD,98.42,Linear Regression
